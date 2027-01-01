@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/wxmyyds/DiscordAutoTranslate/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/wxmyyds/DiscordAutoTranslate?style=flat-square&logo=github" /></a>
   <a href="https://github.com/wxmyyds/DiscordAutoTranslate/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/wxmyyds/DiscordAutoTranslate?style=flat-square" /></a>
-  <a href="https://github.com/wxmyyds/DiscordAutoTranslate/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/wxmyyds/DiscordAutoTranslate/total?style=flat-square" /></a>
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.wxmyyds.discordautotranslate/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.wxmyyds.discordautotranslate/total?style=flat-square" /></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img alt="LibXposed API 102" src="https://img.shields.io/badge/LibXposed-API%20102-5865F2?style=flat-square" />
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/wxmyyds/DiscordAutoTranslate?style=flat-square" /></a>
@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://github.com/wxmyyds/DiscordAutoTranslate/releases/latest">Latest Release</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Xposed-Modules-Repo/io.github.wxmyyds.discordautotranslate">LSPosed Repo</a>
+  <a href="https://github.com/wxmyyds/DiscordAutoTranslate">Source Code</a>
   &nbsp;·&nbsp;
   <a href="#supported-discord-versions">Supported Versions</a>
   &nbsp;·&nbsp;
